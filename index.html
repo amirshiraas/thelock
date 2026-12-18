@@ -167,8 +167,7 @@ header{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.92);backdro
 @media(max-width:820px){.serve{grid-template-columns:1fr}}
 
 /* gallery */
-.gallery{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(10px,1.4vw,18px)}
-.gallery li:first-child{grid-column:span 2;grid-row:span 2}
+.gallery{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(10px,1.4vw,18px)}
 .g-item{position:relative;display:block;width:100%;height:100%;padding:0;border:0;border-radius:14px;overflow:hidden;cursor:zoom-in;background:none}
 .g-item .media{width:100%;height:100%;aspect-ratio:1/1}
 .g-item:hover img{transform:scale(1.06)}
@@ -274,7 +273,7 @@ footer nav a:hover{color:var(--gold2)}
  <div class="hero-bg">
   <picture>
    <source media="(max-width:760px)" srcset="assets/img/hero-800.webp">
-   <img src="assets/img/hero-1600.webp" alt="Close-up of a metal handle on a wooden front door" width="1600" height="1067" fetchpriority="high" onerror="this.parentNode.classList.add('noimg')">
+   <img src="assets/img/hero-1600.webp" alt="Close-up of a dark bronze door knob on a white door" width="1600" height="1065" fetchpriority="high" onerror="this.parentNode.classList.add('noimg')">
   </picture>
  </div>
  
@@ -309,7 +308,7 @@ footer nav a:hover{color:var(--gold2)}
   </div>
   <div class="cards rv">
   <article class="card">
-   <div class="media" data-label="Door locks"><img src="assets/img/products/door-locks.webp" alt="Silver door handle with keys hanging from the lock" width="800" height="600" loading="lazy" decoding="async" onerror="this.parentNode.classList.add('noimg')"></div>
+   <div class="media" data-label="Door locks"><img src="assets/img/products/door-locks.webp" alt="Chrome lever handle and lock with a bunch of keys on a white door" width="800" height="600" loading="lazy" decoding="async" onerror="this.parentNode.classList.add('noimg')"></div>
    <div class="body">
     <h3>Door locks</h3>
     <p>Mortice locks, lever handle sets, cylinders and keys for front, room and bathroom doors.</p>
@@ -317,7 +316,7 @@ footer nav a:hover{color:var(--gold2)}
    </div>
   </article>
   <article class="card">
-   <div class="media" data-label="Glass"><img src="assets/img/products/glass.webp" alt="Glass entrance door set in a glass wall" width="800" height="600" loading="lazy" decoding="async" onerror="this.parentNode.classList.add('noimg')"></div>
+   <div class="media" data-label="Glass"><img src="assets/img/products/glass.webp" alt="Glass facade of a building, lit warm orange from inside" width="800" height="600" loading="lazy" decoding="async" onerror="this.parentNode.classList.add('noimg')"></div>
    <div class="body">
     <h3>Glass</h3>
     <p>Glass for doors and windows – tell us the type and size you need.</p>
@@ -325,7 +324,7 @@ footer nav a:hover{color:var(--gold2)}
    </div>
   </article>
   <article class="card">
-   <div class="media" data-label="Hinges"><img src="assets/img/products/hinges.webp" alt="Close-up of a metal door hinge" width="800" height="600" loading="lazy" decoding="async" onerror="this.parentNode.classList.add('noimg')"></div>
+   <div class="media" data-label="Hinges"><img src="assets/img/products/hinges.webp" alt="Metal hinge being screwed onto a wooden board with a drill" width="800" height="600" loading="lazy" decoding="async" onerror="this.parentNode.classList.add('noimg')"></div>
    <div class="body">
     <h3>Hinges</h3>
     <p>Butt hinges and more for doors, windows and cabinets, in a range of sizes and finishes.</p>
@@ -341,7 +340,7 @@ footer nav a:hover{color:var(--gold2)}
    </div>
   </article>
   <article class="card">
-   <div class="media" data-label="Related items"><img src="assets/img/products/related-items.webp" alt="Assorted metal screws and bolts" width="800" height="600" loading="lazy" decoding="async" onerror="this.parentNode.classList.add('noimg')"></div>
+   <div class="media" data-label="Related items"><img src="assets/img/products/related-items.webp" alt="Pile of assorted screws, bolts and springs" width="800" height="600" loading="lazy" decoding="async" onerror="this.parentNode.classList.add('noimg')"></div>
    <div class="body">
     <h3>Related items</h3>
     <p>Bolts, screws and the other small fittings that finish the job.</p>
@@ -385,15 +384,12 @@ footer nav a:hover{color:var(--gold2)}
    <p>The kind of door and window hardware you'll find at The Lock. Ask us about finishes, sizes and what's in stock.</p>
   </div>
   <ul class="gallery rv">
-  <li><button type="button" class="g-item" data-full="assets/img/gallery/lever-handle-1600.webp" data-i="0" aria-label="View larger: Antique brass handle on a frosted glass door"><span class="media" data-label="lever handle"><img src="assets/img/gallery/lever-handle-800.webp" alt="Antique brass handle on a frosted glass door" width="800" height="800" loading="lazy" decoding="async" onerror="this.parentNode.classList.add('noimg')"></span><span class="g-zoom"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="m20 20-4.5-4.5M11 8v6M8 11h6"/></svg></span></button></li>
-  <li><button type="button" class="g-item" data-full="assets/img/gallery/door-lock-1600.webp" data-i="1" aria-label="View larger: Silver door knob with a deadbolt lock above it"><span class="media" data-label="door lock"><img src="assets/img/gallery/door-lock-800.webp" alt="Silver door knob with a deadbolt lock above it" width="800" height="800" loading="lazy" decoding="async" onerror="this.parentNode.classList.add('noimg')"></span><span class="g-zoom"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="m20 20-4.5-4.5M11 8v6M8 11h6"/></svg></span></button></li>
-  <li><button type="button" class="g-item" data-full="assets/img/gallery/keys-cylinder-1600.webp" data-i="2" aria-label="View larger: Macro view of a lock cylinder and key"><span class="media" data-label="keys and cylinder"><img src="assets/img/gallery/keys-cylinder-800.webp" alt="Macro view of a lock cylinder and key" width="800" height="800" loading="lazy" decoding="async" onerror="this.parentNode.classList.add('noimg')"></span><span class="g-zoom"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="m20 20-4.5-4.5M11 8v6M8 11h6"/></svg></span></button></li>
-  <li><button type="button" class="g-item" data-full="assets/img/gallery/hinge-1600.webp" data-i="3" aria-label="View larger: Close-up of a door hinge"><span class="media" data-label="door hinge"><img src="assets/img/gallery/hinge-800.webp" alt="Close-up of a door hinge" width="800" height="800" loading="lazy" decoding="async" onerror="this.parentNode.classList.add('noimg')"></span><span class="g-zoom"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="m20 20-4.5-4.5M11 8v6M8 11h6"/></svg></span></button></li>
-  <li><button type="button" class="g-item" data-full="assets/img/gallery/door-stopper-1600.webp" data-i="4" aria-label="View larger: Door stopper holding a door open"><span class="media" data-label="door stopper"><img src="assets/img/gallery/door-stopper-800.webp" alt="Door stopper holding a door open" width="800" height="800" loading="lazy" decoding="async" onerror="this.parentNode.classList.add('noimg')"></span><span class="g-zoom"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="m20 20-4.5-4.5M11 8v6M8 11h6"/></svg></span></button></li>
-  <li><button type="button" class="g-item" data-full="assets/img/gallery/glass-door-1600.webp" data-i="5" aria-label="View larger: Modern glass entrance with double doors"><span class="media" data-label="glass door"><img src="assets/img/gallery/glass-door-800.webp" alt="Modern glass entrance with double doors" width="800" height="800" loading="lazy" decoding="async" onerror="this.parentNode.classList.add('noimg')"></span><span class="g-zoom"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="m20 20-4.5-4.5M11 8v6M8 11h6"/></svg></span></button></li>
-  <li><button type="button" class="g-item" data-full="assets/img/gallery/window-handle-1600.webp" data-i="6" aria-label="View larger: Close-up of a window handle"><span class="media" data-label="window handle"><img src="assets/img/gallery/window-handle-800.webp" alt="Close-up of a window handle" width="800" height="800" loading="lazy" decoding="async" onerror="this.parentNode.classList.add('noimg')"></span><span class="g-zoom"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="m20 20-4.5-4.5M11 8v6M8 11h6"/></svg></span></button></li>
-  <li><button type="button" class="g-item" data-full="assets/img/gallery/bolts-screws-1600.webp" data-i="7" aria-label="View larger: Close-up of assorted metal screws and bolts"><span class="media" data-label="bolts and screws"><img src="assets/img/gallery/bolts-screws-800.webp" alt="Close-up of assorted metal screws and bolts" width="800" height="800" loading="lazy" decoding="async" onerror="this.parentNode.classList.add('noimg')"></span><span class="g-zoom"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="m20 20-4.5-4.5M11 8v6M8 11h6"/></svg></span></button></li>
-  <li><button type="button" class="g-item" data-full="assets/img/gallery/window-glass-1600.webp" data-i="8" aria-label="View larger: House with large glass windows reflecting the sky"><span class="media" data-label="window glass"><img src="assets/img/gallery/window-glass-800.webp" alt="House with large glass windows reflecting the sky" width="800" height="800" loading="lazy" decoding="async" onerror="this.parentNode.classList.add('noimg')"></span><span class="g-zoom"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="m20 20-4.5-4.5M11 8v6M8 11h6"/></svg></span></button></li>
+  <li><button type="button" class="g-item" data-full="assets/img/gallery/lever-handle-1600.webp" data-i="0" aria-label="View larger: Ornate brass lever handle on a wooden door with frosted glass panels"><span class="media" data-label="lever handle"><img src="assets/img/gallery/lever-handle-800.webp" alt="Ornate brass lever handle on a wooden door with frosted glass panels" width="800" height="800" loading="lazy" decoding="async" onerror="this.parentNode.classList.add('noimg')"></span><span class="g-zoom"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="m20 20-4.5-4.5M11 8v6M8 11h6"/></svg></span></button></li>
+  <li><button type="button" class="g-item" data-full="assets/img/gallery/door-lock-1600.webp" data-i="1" aria-label="View larger: Steel door knob and euro cylinder lock on a wooden door"><span class="media" data-label="door lock"><img src="assets/img/gallery/door-lock-800.webp" alt="Steel door knob and euro cylinder lock on a wooden door" width="800" height="800" loading="lazy" decoding="async" onerror="this.parentNode.classList.add('noimg')"></span><span class="g-zoom"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="m20 20-4.5-4.5M11 8v6M8 11h6"/></svg></span></button></li>
+  <li><button type="button" class="g-item" data-full="assets/img/gallery/keys-cylinder-1600.webp" data-i="2" aria-label="View larger: Macro view of the pins inside a lock cylinder, with a key"><span class="media" data-label="keys and cylinder"><img src="assets/img/gallery/keys-cylinder-800.webp" alt="Macro view of the pins inside a lock cylinder, with a key" width="800" height="800" loading="lazy" decoding="async" onerror="this.parentNode.classList.add('noimg')"></span><span class="g-zoom"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="m20 20-4.5-4.5M11 8v6M8 11h6"/></svg></span></button></li>
+  <li><button type="button" class="g-item" data-full="assets/img/gallery/glass-door-1600.webp" data-i="3" aria-label="View larger: White double doors set into a glass-panelled entrance"><span class="media" data-label="glass door"><img src="assets/img/gallery/glass-door-800.webp" alt="White double doors set into a glass-panelled entrance" width="800" height="800" loading="lazy" decoding="async" onerror="this.parentNode.classList.add('noimg')"></span><span class="g-zoom"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="m20 20-4.5-4.5M11 8v6M8 11h6"/></svg></span></button></li>
+  <li><button type="button" class="g-item" data-full="assets/img/gallery/window-glass-1600.webp" data-i="4" aria-label="View larger: Glass windows on a dark timber house"><span class="media" data-label="window glass"><img src="assets/img/gallery/window-glass-800.webp" alt="Glass windows on a dark timber house" width="800" height="800" loading="lazy" decoding="async" onerror="this.parentNode.classList.add('noimg')"></span><span class="g-zoom"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="m20 20-4.5-4.5M11 8v6M8 11h6"/></svg></span></button></li>
+  <li><button type="button" class="g-item" data-full="assets/img/gallery/bolts-screws-1600.webp" data-i="5" aria-label="View larger: Old screws, bolts and a nut on a dark surface"><span class="media" data-label="bolts and screws"><img src="assets/img/gallery/bolts-screws-800.webp" alt="Old screws, bolts and a nut on a dark surface" width="800" height="800" loading="lazy" decoding="async" onerror="this.parentNode.classList.add('noimg')"></span><span class="g-zoom"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="m20 20-4.5-4.5M11 8v6M8 11h6"/></svg></span></button></li>
   </ul>
  </div>
 </section>

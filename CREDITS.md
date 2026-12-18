@@ -11,40 +11,30 @@ Every photo, video or other third-party file used on this site is listed here wi
 
 ## Stock photos
 
-**Status: not yet downloaded.** Pexels blocks automated downloads from the build environment, so each file below has to be downloaded by hand from its page.
+All are from Pexels and used under the Pexels licence (https://www.pexels.com/license/): free to use, no attribution required. They were downloaded by hand on 2026-12-18 and converted to WebP for the site. The originals are not stored in the repo.
 
-Before you download each one:
+**Still to fill in:** you didn't send a `credits.txt`, so the source page and photographer could only be confirmed where they're stored in the photo file itself (marked "from file data"). For the others, "Page" is the link from the download guide; check that it's the photo you actually downloaded, then fill in the author.
 
-1. Open the page and check that the photo shows what the "Shows" column says.
-2. Check that it is marked **Free** under the Pexels licence (https://www.pexels.com/license/).
-3. Check that it has **no visible brand names or logos** and **no identifiable people**.
-4. Note the photographer's name. It is shown on the page and goes in the "Author" column.
+| File(s) | Shows | Page | Author | Licence |
+|---|---|---|---|---|
+| `assets/img/hero-1600.webp`, `assets/img/hero-800.webp` | Dark bronze door knob on a white door | [fill in – a different photo from the guide's suggestion] | Brett Sayles (from file data) | Pexels licence |
+| `assets/img/products/door-locks.webp` | Chrome lever handle and lock with keys | https://www.pexels.com/photo/keys-inserted-in-the-lock-of-a-door-7641991/ (confirm) | [fill in] | Pexels licence |
+| `assets/img/products/glass.webp` | Glass facade lit orange from inside (cropped to the top so a shop name reflected in the doors is out of frame) | [fill in] | [fill in] | Pexels licence |
+| `assets/img/products/hinges.webp` | Hinge being screwed onto wood with a drill | [fill in] | Karolina Grabowska, Kaboompics (from file data) | Pexels licence |
+| `assets/img/products/related-items.webp` | Pile of screws, bolts and springs | https://www.pexels.com/photo/metal-screws-and-bolts-9966689/ (confirm) | [fill in] | Pexels licence |
+| `assets/img/gallery/lever-handle-800.webp`, `-1600.webp` | Ornate brass lever handle, frosted glass door | https://www.pexels.com/photo/antique-brass-door-handle-on-frosted-glass-door-37596022/ (confirm) | [fill in] | Pexels licence |
+| `assets/img/gallery/door-lock-800.webp`, `-1600.webp` | Steel knob and euro cylinder lock on wood | https://www.pexels.com/photo/silver-door-knob-and-deadbolt-285669/ (confirm) | [fill in] | Pexels licence |
+| `assets/img/gallery/keys-cylinder-800.webp`, `-1600.webp` | Macro of a lock cylinder with a key | https://www.pexels.com/photo/lock-barrel-28119421/ (confirm) | [fill in] | Pexels licence |
+| `assets/img/gallery/glass-door-800.webp`, `-1600.webp` | White double doors in a glass entrance (cropped so a door label is out of frame) | https://www.pexels.com/photo/modern-glass-building-entrance-with-double-doors-33903294/ (confirm) | [fill in] | Pexels licence |
+| `assets/img/gallery/window-glass-800.webp`, `-1600.webp` | Glass windows on a dark timber house | https://www.pexels.com/photo/clear-glass-designed-house-1701402/ (confirm) | [fill in] | Pexels licence |
+| `assets/img/gallery/bolts-screws-800.webp`, `-1600.webp` | Old screws, bolts and a nut | https://www.pexels.com/photo/close-up-of-assorted-metal-screws-and-bolts-28700640/ (confirm) | [fill in] | Pexels licence |
 
-Then save the original into `assets/originals/` under the name given, and convert it to the WebP sizes listed. "800 + 1600" means two files: `<name>-800.webp` and `<name>-1600.webp`. Images should be under 250 KB each.
+### Still missing
 
-Rows marked **PICK** had no clean, suitable match in search: the results were rusty, antique or off-topic. Choose one from the search link instead.
-
-| Slot | Save as | Sizes | Page | Shows | Author |
-|---|---|---|---|---|---|
-| Hero (desktop + mobile) | `assets/img/hero-1600.webp`, `assets/img/hero-800.webp` | 1600×1067, 800×1067 (portrait crop) | https://www.pexels.com/photo/metal-handle-on-wooden-door-5428358/ (alternative: https://www.pexels.com/photo/close-up-of-the-handle-of-a-door-10719647/) | Metal handle on a wooden front door | [fill in] |
-| Product: Door locks | `assets/img/products/door-locks.webp` | 800×600 | https://www.pexels.com/photo/keys-inserted-in-the-lock-of-a-door-7641991/ | Silver handle with keys in the lock | [fill in] |
-| Product: Glass | `assets/img/products/glass.webp` | 800×600 | https://www.pexels.com/photo/glass-door-and-wall-of-a-building-11128438/ | Glass door and glass wall | [fill in] |
-| Product: Hinges | `assets/img/products/hinges.webp` | 800×600 | **PICK** from https://www.pexels.com/search/door%20hinge/ (clean, not rusty) | Door hinge close-up | [fill in] |
-| Product: Door hooks | `assets/img/products/door-hooks.webp` | 800×600 | **PICK** from https://www.pexels.com/search/door%20hook/ or https://www.pexels.com/search/door%20stop/ | Door hook / door holder | [fill in] |
-| Product: Related items | `assets/img/products/related-items.webp` | 800×600 | https://www.pexels.com/photo/metal-screws-and-bolts-9966689/ | Metal screws and bolts | [fill in] |
-| Gallery 1 (large) | `assets/img/gallery/lever-handle-*.webp` | 800 + 1600 | https://www.pexels.com/photo/antique-brass-door-handle-on-frosted-glass-door-37596022/ | Brass handle on a frosted glass door | [fill in] |
-| Gallery 2 | `assets/img/gallery/door-lock-*.webp` | 800 + 1600 | https://www.pexels.com/photo/silver-door-knob-and-deadbolt-285669/ | Door knob and deadbolt | [fill in] |
-| Gallery 3 | `assets/img/gallery/keys-cylinder-*.webp` | 800 + 1600 | https://www.pexels.com/photo/lock-barrel-28119421/ | Lock cylinder and key (macro) | [fill in] |
-| Gallery 4 | `assets/img/gallery/hinge-*.webp` | 800 + 1600 | **PICK** from https://www.pexels.com/search/hinges/ | Door hinge | [fill in] |
-| Gallery 5 | `assets/img/gallery/door-stopper-*.webp` | 800 + 1600 | **PICK** from https://www.pexels.com/search/door%20stop/ | Door stopper | [fill in] |
-| Gallery 6 | `assets/img/gallery/glass-door-*.webp` | 800 + 1600 | https://www.pexels.com/photo/modern-glass-building-entrance-with-double-doors-33903294/ | Glass double doors | [fill in] |
-| Gallery 7 | `assets/img/gallery/window-handle-*.webp` | 800 + 1600 | **PICK** from https://www.pexels.com/search/window%20handle/ | Window handle | [fill in] |
-| Gallery 8 | `assets/img/gallery/bolts-screws-*.webp` | 800 + 1600 | https://www.pexels.com/photo/close-up-of-assorted-metal-screws-and-bolts-28700640/ | Assorted screws and bolts | [fill in] |
-| Gallery 9 | `assets/img/gallery/window-glass-*.webp` | 800 + 1600 | https://www.pexels.com/photo/clear-glass-designed-house-1701402/ | House with large glass windows | [fill in] |
-
-Gallery images are square crops (1:1). The 1600 version is used in the lightbox and can keep the original aspect ratio.
-
-If a photo differs from the "Shows" column, update its `alt` text in `index.html` to match what it really shows.
+| Slot | Save as | Where to look |
+|---|---|---|
+| Product: Door hooks (the card shows a placeholder until this is added) | `door-hooks.jpg` | https://www.pexels.com/search/door%20hook/ or https://www.pexels.com/search/door%20stop/ |
+| Gallery (optional; the gallery works with the 6 above) | `gallery-hinge.jpg`, `gallery-door-stopper.jpg`, `gallery-window-handle.jpg` | https://www.pexels.com/search/hinges/, https://www.pexels.com/search/door%20stop/, https://www.pexels.com/search/window%20handle/ |
 
 ## Video
 
