@@ -33,7 +33,6 @@ All are from Pexels and used under the Pexels licence (https://www.pexels.com/li
 
 | Slot | Save as | Where to look |
 |---|---|---|
-| Product: Door hooks (the card shows a placeholder until this is added) | `door-hooks.jpg` | https://www.pexels.com/search/door%20hook/ or https://www.pexels.com/search/door%20stop/ |
 | Gallery (optional; the gallery works with the 6 above) | `gallery-hinge.jpg`, `gallery-door-stopper.jpg`, `gallery-window-handle.jpg` | https://www.pexels.com/search/hinges/, https://www.pexels.com/search/door%20stop/, https://www.pexels.com/search/window%20handle/ |
 
 ## Video
